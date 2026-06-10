@@ -1,6 +1,6 @@
 
 
-#Flutter Blog App
+Flutter Blog App
 
 A modern cross-platform blog application built with Flutter and Firebase, allowing users to create, edit, delete, and explore blogs seamlessly. The application features secure authentication, real-time data synchronization, and an intuitive user experience.
 
